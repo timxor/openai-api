@@ -1,0 +1,15 @@
+{
+  "name": "get_users_insurance",
+  "description": "Return the user's insurance details for a given user_id.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "user_id": {
+        "type": "string",
+        "description": "The unique user identifier."
+      }
+    },
+    "required": ["user_id"],
+    "additionalProperties": false
+  }
+}
