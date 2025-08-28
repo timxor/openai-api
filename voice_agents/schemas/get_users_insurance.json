@@ -1,0 +1,15 @@
+{
+  "name": "get_users_insurance",
+  "description": "Save the caller's insurance details after collecting from speech.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "carrier":   { "type": "string", "description": "Insurance carrier name (required)." },
+      "plan":      { "type": "string", "description": "Plan name or tier (optional)." },
+      "member_id": { "type": "string", "description": "Member or policy identifier (optional)." },
+      "stream_id": { "type": "string", "description": "Twilio/OpenAI session identifier for state scoping." }
+    },
+    "required": ["carrier"],
+    "additionalProperties": false
+  }
+}

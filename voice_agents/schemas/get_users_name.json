@@ -1,0 +1,14 @@
+{
+  "name": "get_users_name",
+  "description": "Save the caller's first and last name after collecting from speech.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "first_name": { "type": "string", "description": "Caller first name (parsed from speech)." },
+      "last_name":  { "type": "string", "description": "Caller last name (parsed from speech)." },
+      "stream_id":  { "type": "string", "description": "Twilio/OpenAI session identifier for state scoping." }
+    },
+    "required": ["first_name", "last_name"],
+    "additionalProperties": false
+  }
+}
